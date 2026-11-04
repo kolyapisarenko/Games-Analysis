@@ -1,0 +1,10 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+games_analysis_vevn/
+
+# VS Code files
+.vscode/
+*.code-worspace
